@@ -1,0 +1,14 @@
+{
+  "name": "coetrappers/coetrappers-product-sync",
+  "description": "Starter plugin for importing external product data into WooCommerce.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Coetrappers\\\\CoetrappersProductSync\\\\": "includes/"
+    }
+  }
+}
