@@ -1,12 +1,12 @@
 <?php
-namespace Coetrappers\CoetrappersProductSync;
+namespace Codetrappers\CodetrappersProductSync;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class CoetrappersProductSyncPlugin {
-	const OPTION_KEY = 'coetrappers-product-sync_settings';
+class CodetrappersProductSyncPlugin {
+	const OPTION_KEY = 'codetrappers-product-sync_settings';
 
 	public function boot() {
 		add_action( 'init', array( $this, 'register_post_meta' ) );
@@ -17,7 +17,7 @@ class CoetrappersProductSyncPlugin {
 	public function register_post_meta() {
 		register_post_meta(
 			'',
-			'_coetrappers-product-sync_status',
+			'_codetrappers-product-sync_status',
 			array(
 				'show_in_rest'      => true,
 				'single'            => true,
@@ -63,7 +63,7 @@ class CoetrappersProductSyncPlugin {
 
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 
-		if ( ! $screen || 'settings_page_coetrappers-product-sync' === $screen->id ) {
+		if ( ! $screen || 'settings_page_codetrappers-product-sync' === $screen->id ) {
 			return;
 		}
 
@@ -75,7 +75,7 @@ class CoetrappersProductSyncPlugin {
 
 		printf(
 			'<div class="notice notice-info"><p>%s</p></div>',
-			esc_html__( 'Coetrappers Product Sync starter is active. Extend the bootstrap logic in includes/class-coetrappers-product-sync.php.', 'coetrappers-product-sync' )
+			esc_html__( 'Codetrappers Product Sync starter is active. Extend the bootstrap logic in includes/class-codetrappers-product-sync.php.', 'codetrappers-product-sync' )
 		);
 	}
 }
